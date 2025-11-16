@@ -1,0 +1,7 @@
+# CollegeOLX - Apache Configuration (Minimal for testing)
+
+# Enable Rewrite Engine
+RewriteEngine On
+
+# Prevent directory listing
+Options -Indexes

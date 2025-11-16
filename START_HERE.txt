@@ -1,0 +1,99 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║        🚀 COLLEGEOLX - QUICK START GUIDE                    ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 FOLLOW THESE 4 SIMPLE STEPS:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: INSTALL XAMPP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  1. Download from: https://www.apachefriends.org/download.html
+  2. Install it (default location: C:\xampp)
+  3. Open "XAMPP Control Panel"
+  4. Click "Start" for Apache
+  5. Click "Start" for MySQL
+     (Both should turn GREEN)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 2: MOVE PROJECT FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Copy ALL files from this folder to:
+  
+  📁 C:\xampp\htdocs\collegeolx\
+  
+  OR double-click: setup_windows.bat (Windows only)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 3: CREATE DATABASE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  1. Open browser: http://localhost/phpmyadmin
+  2. Click "Import" tab (top menu)
+  3. Click "Choose File"
+  4. Select: database\seed.sql
+  5. Click "Go" button
+  6. Wait for "Import successful" message
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 4: OPEN YOUR WEBSITE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Open browser and go to:
+  
+  🌐 http://localhost/collegeolx
+  
+  ✅ You should see the home page!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔐 TEST LOGIN:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Admin Account:
+  • Email: admin@example.com
+  • Password: Admin@123
+  
+  User Account:
+  • Email: user1@scet.ac.in
+  • Password: User@123
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ VERIFY SETUP:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Open in browser:
+  http://localhost/collegeolx/check_setup.php
+  
+  This will check if everything is configured correctly!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❌ PROBLEMS?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  • Website not opening?
+    → Check Apache is running (green in XAMPP)
+  
+  • Database error?
+    → Check MySQL is running (green in XAMPP)
+    → Make sure database is imported
+  
+  • Can't login?
+    → Make sure database is imported
+    → Try default password: Admin@123
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 MORE HELP:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  • Quick Start: QUICK_START.md
+  • Detailed Guide: SETUP_GUIDE.md
+  • Full Documentation: README.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 GOOD LUCK WITH YOUR PROJECT!
+
+
